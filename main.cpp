@@ -30,18 +30,33 @@ void digit_sum() {
     (void)total;
 }
 
+void bit_flip() {
+    unsigned int n = 0b1100u;
+    unsigned int flipped = n ^ 0b1111u;
+    (void)flipped;
+}
+
+void count_zeros() {
+    int n = 102030;
+    int zeros = 0;
+    while (n > 0) { if (n % 10 == 0) zeros += 1; n /= 10; }
+    (void)zeros;
+}
+
 extern "C" int frost_compass();
-extern "C" void swift_kite();
-extern "C" void subtle_maple();
-extern "C" void quiet_marble();
+extern "C" void subtle_canyon();
+extern "C" void lunar_thorn();
+extern "C" void sable_delta();
 
 int main() {
     count_down();
     square_value();
     integer_power();
     digit_sum();
-    swift_kite();
-    subtle_maple();
-    quiet_marble();
+    bit_flip();
+    count_zeros();
+    subtle_canyon();
+    lunar_thorn();
+    sable_delta();
     return frost_compass();
 }
